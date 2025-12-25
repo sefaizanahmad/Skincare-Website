@@ -1,0 +1,390 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Outfit", sans-serif !important;
+}
+
+.primary-txt {
+  color: #ffaead;
+}
+
+.secondary-txt {
+  color: #fff5f5;
+}
+
+.primary-bg {
+  background-color: #ffaead;
+}
+
+.secondary-bg {
+  background-color: #fff5f5;
+}
+
+.primary-btn {
+  background-color: #ffaead;
+  color: #ffffff;
+  transition: 0.3s all;
+  text-decoration: none;
+  display: inline-block;
+}
+.primary-btn:hover {
+  background-color: #fff5f5;
+  color: #ffaead;
+}
+
+.hd-font {
+  font-family: "Playfair Display", serif !important;
+}
+
+nav .show {
+  z-index: 999;
+  background-color: #ffffff;
+}
+
+.marquee-container {
+  width: 100%;
+  overflow: hidden;
+  white-space: nowrap;
+  box-sizing: border-box;
+  background-color: #ffaead;
+}
+.marquee-container .marquee {
+  display: inline-block;
+  padding-left: 100%;
+  animation: marquee 25s linear infinite;
+}
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.top-leaf {
+  position: absolute;
+  top: 0%;
+  left: 37%;
+  transform: translate(-50%, 0%);
+  width: 120px;
+  rotate: -180deg;
+}
+
+.hero {
+  height: calc(100vh - 200px);
+}
+.hero .hero-img {
+  max-width: 525px;
+  height: 350px;
+}
+.hero .hero-img img {
+  width: 100%;
+}
+.hero .flower {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 250px;
+}
+
+.leaf {
+  position: absolute;
+  bottom: 0px;
+  left: -4px;
+  width: 180px;
+  rotate: -180deg;
+  transform: scaleY(-1);
+}
+
+.leaf3 {
+  position: absolute;
+  bottom: 0px;
+  right: 0px;
+  width: 180px;
+  rotate: 0deg;
+  transform: scaleY(-1);
+}
+
+.services::before {
+  background-color: #fff5f5;
+  height: 100%;
+  width: 95%;
+  right: 0;
+  top: 0rem;
+  position: absolute;
+  content: "";
+  border-radius: 30px 0px 0px 30px;
+  z-index: -1;
+}
+.services .service-box {
+  height: 350px;
+  position: relative;
+  transition: 0.3s all;
+}
+.services .service-box::before {
+  content: "";
+  position: absolute;
+  height: 50%;
+  width: 100%;
+  left: 0;
+  bottom: 0;
+  background: linear-gradient(to top, #ffaead, transparent);
+  transition: 0.3s all;
+}
+.services .service-box img {
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+  transition: 0.3s all;
+}
+.services .service-box h4 {
+  z-index: 2;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+  color: #ffffff;
+}
+.services .service-box:hover img {
+  transform: scale(1.1);
+}
+
+.swiper-pagination-bullet-active {
+  background-color: #ffaead !important;
+}
+
+.swiper-pagination-bullet {
+  background-color: #868686;
+  padding: 6px;
+}
+
+.about .about-img {
+  width: 90%;
+}
+.about .flower {
+  left: -10%;
+}
+
+.choose::before {
+  background-color: #fff5f5;
+  height: 100%;
+  width: 95%;
+  left: 0;
+  top: 0rem;
+  position: absolute;
+  content: "";
+  border-radius: 0px 30px 30px 0px;
+  z-index: -1;
+}
+.choose .icon {
+  background-color: #fff5f5;
+  width: 80px;
+  height: 80px;
+}
+
+.partner .leaf {
+  position: absolute;
+  bottom: -50px;
+  left: -4px;
+  width: 180px;
+  rotate: -180deg;
+  transform: scaleY(-1);
+}
+.partner .leaf1 {
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  width: 180px;
+  rotate: 0deg;
+  transform: scaleY(-1);
+}
+
+.testmonials {
+  margin-top: 8rem !important;
+}
+.testmonials::before {
+  background-color: #fff5f5;
+  height: 100%;
+  width: 95%;
+  right: 0;
+  top: 0rem;
+  position: absolute;
+  content: "";
+  border-radius: 30px 0px 0px 30px;
+  z-index: -1;
+}
+.testmonials .profile {
+  width: 70px;
+  height: 70px;
+}
+.testmonials .profile img {
+  width: 100%;
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+.testmonials .swiper-pagination-bullet-active {
+  background-color: #ffaead !important;
+}
+.testmonials .swiper-pagination-bullet {
+  background-color: #868686;
+  padding: 6px;
+}
+
+.stars {
+  color: #ffaead;
+}
+
+.team .leaf {
+  position: absolute;
+  bottom: -50px;
+  left: -4px;
+  width: 180px;
+  rotate: -180deg;
+  transform: scaleY(-1);
+}
+.team .leaf1 {
+  position: absolute;
+  top: 0px;
+  right: 0px;
+  width: 180px;
+  rotate: 0deg;
+  transform: scaleY(-1);
+}
+.team .team-box {
+  position: relative;
+}
+.team .team-box::before {
+  content: "";
+  position: absolute;
+  height: 50%;
+  width: 100%;
+  left: 0;
+  bottom: 0;
+  background: linear-gradient(to top, #ffaead, transparent);
+  transition: 0.3s all;
+}
+.team .team-box h4 {
+  z-index: 2;
+  bottom: 20px;
+  width: 100%;
+  text-align: center;
+  color: #ffffff;
+}
+
+footer {
+  margin-top: 7rem !important;
+}
+footer::before {
+  background: linear-gradient(to left, #ffaead, #fff5f5, #ffaead);
+  height: 100%;
+  width: 95%;
+  left: 0;
+  top: 0rem;
+  position: absolute;
+  content: "";
+  border-radius: 0px 30px 30px 0px;
+  z-index: -1;
+}
+footer .links {
+  list-style-type: none;
+  line-height: 2;
+}
+footer .links a {
+  color: #000000;
+}
+
+.lower .media a {
+  background-color: #fff5f5;
+  padding: 12px;
+  width: 50px;
+  text-align: center;
+  color: #ffaead;
+  border-radius: 100px;
+  transition: 0.3s all;
+}
+.lower .media a:hover {
+  background-color: #ffaead;
+  color: #000000;
+}
+
+.title {
+  height: 35vh;
+}
+.title .leaf2 {
+  top: -45%;
+}
+
+.counter {
+  position: relative;
+}
+.counter::before {
+  background-color: #fff5f5;
+  height: 100%;
+  width: 95%;
+  right: 0;
+  top: 0rem;
+  position: absolute;
+  content: "";
+  border-radius: 30px 0px 0px 30px;
+  z-index: -1;
+}
+
+.ser-pg::before {
+  display: none;
+}
+
+.ser-detail .detail-img {
+  height: 500px;
+}
+.ser-detail .detail-img img {
+  height: 100%;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+.ser-testmonials {
+  margin-top: inherit !important;
+}
+.ser-testmonials::before {
+  border-radius: 0px 30px 30px 0px;
+  left: 0;
+}
+
+.gallery img {
+  height: 350px;
+  -o-object-fit: cover;
+     object-fit: cover;
+}
+
+@media (max-width: 550px) {
+  .hero .flower {
+    top: 50%;
+    width: 150px;
+  }
+  .about .flower {
+    width: 150px;
+  }
+}
+@media (max-width: 768px) {
+  .hero {
+    height: 100%;
+  }
+  .hero .hero-img {
+    height: inherit;
+  }
+  .leaf {
+    width: 120px !important;
+  }
+  .leaf3 {
+    width: 120px !important;
+  }
+  .leaf1 {
+    width: 120px !important;
+  }
+}/*# sourceMappingURL=style.css.map */
